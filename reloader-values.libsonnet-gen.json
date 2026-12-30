@@ -1,0 +1,10 @@
+{
+  "description": "reloader Helm values jsonnet library",
+  "type": "helm",
+  "discover": {
+    "type": "helm",
+    "chart": "reloader",
+    "repo": "https://stakater.github.io/stakater-charts",
+    "versionLimit": 4
+  }
+}
